@@ -1,2 +1,2 @@
-* [test link](#Test H1)
+* [test link](#TestH1)
 * TEST H2
