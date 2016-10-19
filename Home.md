@@ -43,5 +43,5 @@ This is the wiki page for Mazda3 CMU hacks. See the subpages for information on 
 .  
 .  
 .  
-# <a name="Test H1"></a> Some heading
+# <a name="TestH1"></a> Some heading
 This is a test.
